@@ -1,4 +1,4 @@
-# 🔐 Public-Key Cryptography from Scratch (Python)
+# 🔐 Public-Key Cryptography (Python)
 
 Pure-Python implementations of core public-key cryptographic algorithms, complete with mathematical complexity analysis, security validation and an automated unit test suite.
 
